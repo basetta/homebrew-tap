@@ -1,8 +1,8 @@
 class PrShepherd < Formula
   desc "Stateful local PR review shepherd with TUI and human-gated GitHub reviews"
   homepage "https://github.com/basetta/pr-shepherd"
-  url "https://github.com/basetta/pr-shepherd/releases/download/v0.13.0/pr-shepherd-0.13.0.tgz"
-  sha256 "c38350ee3bd9133fd845cb7755d149847e83db0d83e81b56b9d66f94139dafe7"
+  url "https://github.com/basetta/pr-shepherd/releases/download/v0.13.1/pr-shepherd-0.13.1.tgz"
+  sha256 "e44bc6c4c9bbe2f85d8134ad54c8dbe69192ec3abb031fe40ad8b60611207fbd"
 
   depends_on "gh"
   depends_on "node"
